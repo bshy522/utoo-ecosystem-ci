@@ -1,0 +1,249 @@
+fixtures/utoo-repl-evjs/package.json
+  s_a3d400eeec9883::t_c20b31be9a83eb 1-32
+fixtures/utoo-repl-evjs/src/components/ui/button.tsx
+  s_a3d400eeec9883::t_75991d2fa751c3 2
+  s_a3d400eeec9883::t_34a60785dc98d6 1,3-49
+fixtures/utoo-repl-evjs/utoopack.json
+  s_a3d400eeec9883::t_d7b41a616533be 1-12
+fixtures/utoo-repl-react-app/src/components/ui/input.tsx
+  s_a3d400eeec9883::t_ca1582fe452e18 1-20
+scripts/utoo-repl/helpers.mjs
+  s_a3d400eeec9883::t_54014982d633e9 20-21
+  s_a3d400eeec9883::t_8657195502c625 1-19,22-51
+scripts/prepare-utoo-repl-fixture.mjs
+  s_a3d400eeec9883::t_0c37a88771bba7 10,18,24,27
+  s_a3d400eeec9883::t_13a72248860358 1-9,11-17,19-23,25-26,28-100
+fixtures/utoo-repl-react-app/src/pages/Todo/TaskFormSheet.tsx
+  s_a3d400eeec9883::t_6d6e52a1ede4d6 1-200
+fixtures/utoo-repl-react-app/src/components/ui/label.tsx
+  s_a3d400eeec9883::t_18c7411c03bd80 2
+  s_a3d400eeec9883::t_071cad9fe34d8c 1,3-19
+fixtures/utoo-repl-react-app/src/pages/Todo/TaskCard.tsx
+  s_a3d400eeec9883::t_c86c5445c60ce2 1-101
+fixtures/utoo-repl-evjs/src/index.css
+  s_a3d400eeec9883::t_89437d34ab422d 1-60
+fixtures/utoo-repl-react-app/src/components/ui/button.tsx
+  s_a3d400eeec9883::t_170046f0eddecf 1,3-49
+  s_a3d400eeec9883::t_7982569c9d1773 2
+fixtures/utoo-repl-evjs/src/components/ui/switch.tsx
+  s_a3d400eeec9883::t_78fe4f8a716b01 1-27
+.github/workflows/web-ecosystem-ci.yml
+  s_a3d400eeec9883::t_6d440ef885b465 10-13,25-34,40-65,68-71,116-117,123-124
+fixtures/utoo-repl-react-app/tailwind.config.js
+  s_a3d400eeec9883::t_2e5db68cf40d10 1-57
+fixtures/utoo-repl-evjs/src/components/ui/input.tsx
+  s_a3d400eeec9883::t_52e8e5da2249e4 1-20
+fixtures/utoo-repl-react-app/src/lib/utils.ts
+  s_a3d400eeec9883::t_d14910f7a5118a 1-6
+fixtures/utoo-repl-evjs/tsconfig.json
+  s_a3d400eeec9883::t_08007413cb4a81 1-19
+fixtures/utoo-repl-evjs/src/components/ui/badge.tsx
+  s_a3d400eeec9883::t_b6ea8aa29ea431 1
+  s_a3d400eeec9883::t_cc0d03bcae44ce 2-33
+fixtures/utoo-repl-react-app/src/pages/Todo/KanbanBoard.tsx
+  s_a3d400eeec9883::t_94f3f6d92867a1 1-55
+fixtures/utoo-repl-react-app/tsconfig.json
+  s_a3d400eeec9883::t_f6c59a1ce328e7 1-24
+fixtures/utoo-repl-react-app/src/pages/Todo/hooks/useDragDrop.ts
+  s_a3d400eeec9883::t_9a2f41f60b2de4 1-49
+fixtures/utoo-repl-react-app/src/components/ui/tooltip.tsx
+  s_a3d400eeec9883::t_bee451a6404f6e 1-28
+fixtures/utoo-repl-react-app/src/pages/NotFound.tsx
+  s_a3d400eeec9883::t_4248518f2903fa 1-24
+fixtures/utoo-repl-react-app/utoopack.json
+  s_a3d400eeec9883::t_39379b2d9998aa 1-12
+test/cli.test.mjs
+  s_a3d400eeec9883::t_f3b2c3df22c4c1 32-43,51
+fixtures/utoo-repl-evjs/src/components/ui/card.tsx
+  s_a3d400eeec9883::t_f1d6e0cf009284 1-56
+scripts/utoo-repl/playwright.config.mjs
+  s_a3d400eeec9883::t_cfd088af80d392 5,8
+scripts/check-workflow.mjs
+  s_a3d400eeec9883::t_e395abb6a59cb3 50-58
+fixtures/utoo-repl-react-app/src/main.tsx
+  s_a3d400eeec9883::t_23a8d449338e2a 1-6
+fixtures/utoo-repl-react-app/src/App.css
+  s_a3d400eeec9883::t_23ebb25b50798a 1-3
+fixtures/utoo-repl-evjs/src/HomePage.tsx
+  s_a3d400eeec9883::t_ad2bad9278fae8 1-75
+fixtures/utoo-repl-react-app/src/pages/Todo/KanbanColumn.tsx
+  s_a3d400eeec9883::t_a54db6d6102780 1-93
+utlint.config.ts
+  s_a3d400eeec9883::t_66c5a462145526 3-22,24-31
+scripts/utoo-repl/utoo-repl-react-app.spec.mjs
+  s_a3d400eeec9883::t_b4b34d2218ff78 46-48
+  s_a3d400eeec9883::t_67f896e60e5200 1-43,45,49-52
+  s_a3d400eeec9883::t_a680afef08f4bf 44
+test/prepare-utoo-repl-fixture.test.mjs
+  s_a3d400eeec9883::t_f511ad12fc81c8 1-68
+fixtures/utoo-repl-evjs/src/App.tsx
+  s_a3d400eeec9883::t_ca8e4f47067ca4 1-41
+fixtures/utoo-repl-react-app/src/pages/Todo/hooks/useTasks.ts
+  s_a3d400eeec9883::t_c0f846dba822e1 1-125
+scripts/utoo-repl/utoo-repl-evjs.spec.mjs
+  s_a3d400eeec9883::t_31354a874e1ee6 48-49
+  s_a3d400eeec9883::t_a30ff4a61b7fc2 1-47,50-52
+test/suites.test.mjs
+  s_a3d400eeec9883::t_b9a82a571e5761 48-49,64-81
+  s_e452e8c1de41fe::t_b81e38fc952298 82-83
+fixtures/utoo-repl-react-app/src/components/ui/badge.tsx
+  s_a3d400eeec9883::t_1260bb2fce0aae 1
+  s_a3d400eeec9883::t_865e04757c097e 2-33
+fixtures/utoo-repl-evjs/src/components/ui/label.tsx
+  s_a3d400eeec9883::t_54b4b6f2753a95 1,3-19
+  s_a3d400eeec9883::t_3cdd27475b6ea7 2
+fixtures/utoo-repl-react-app/src/App.tsx
+  s_a3d400eeec9883::t_7692fc51ad6c83 1-25
+fixtures/utoo-repl-evjs/src/NotFound.tsx
+  s_a3d400eeec9883::t_6bb5e429437223 1-22
+fixtures/utoo-repl-evjs/src/main.tsx
+  s_a3d400eeec9883::t_b2e22b067fe53a 1-14
+fixtures/utoo-repl-react-app/src/types/todo.ts
+  s_a3d400eeec9883::t_6b56603d678a6e 1-31
+fixtures/utoo-repl-react-app/postcss.config.js
+  s_a3d400eeec9883::t_d64f383b42f3f6 1-3
+fixtures/utoo-repl-evjs/src/components/ui/dialog.tsx
+  s_a3d400eeec9883::t_4b5a42187914a0 1-102
+fixtures/utoo-repl-evjs/src/lib/utils.ts
+  s_a3d400eeec9883::t_67b0773977170d 1-6
+fixtures/utoo-repl-evjs/postcss.config.js
+  s_a3d400eeec9883::t_554e242b08bbe7 1-3
+fixtures/utoo-repl-react-app/src/components/ui/select.tsx
+  s_a3d400eeec9883::t_f1c8e5a2d21806 1-151
+fixtures/utoo-repl-react-app/src/pages/Todo/TaskFilterBar.tsx
+  s_a3d400eeec9883::t_535e6b72a99ad9 1-84
+fixtures/utoo-repl-evjs/tailwind.config.js
+  s_a3d400eeec9883::t_32931853e3d450 1-57
+fixtures/utoo-repl-evjs/src/components/ui/tooltip.tsx
+  s_a3d400eeec9883::t_6b5d8b83c8807b 1-28
+src/cli.mjs
+  s_a3d400eeec9883::t_0cad67aee51273 161,171
+fixtures/utoo-repl-evjs/src/components/ui/tabs.tsx
+  s_a3d400eeec9883::t_e26da6d3bd086a 1-53
+fixtures/utoo-repl-react-app/src/components/ui/textarea.tsx
+  s_a3d400eeec9883::t_02c894c8bced5f 1-21
+fixtures/utoo-repl-react-app/src/pages/Todo/index.tsx
+  s_a3d400eeec9883::t_98f08012fa0be6 1-75
+src/suites.mjs
+  s_a3d400eeec9883::t_6872d115ab3a05 103-122
+  s_a3d400eeec9883::t_f139eb1cf9ca99 310-313,315,317-332
+  s_a3d400eeec9883::t_0fcd7f50c63f48 12-14
+fixtures/utoo-repl-evjs/src/ComponentGallery.tsx
+  s_a3d400eeec9883::t_3f7164f17c08cb 1-115
+fixtures/utoo-repl-react-app/src/index.css
+  s_a3d400eeec9883::t_6c9fa71802717d 1-60
+fixtures/utoo-repl-react-app/package.json
+  s_a3d400eeec9883::t_bd6c2812eea2a0 1-33
+fixtures/utoo-repl-react-app/src/components/ui/sheet.tsx
+  s_a3d400eeec9883::t_d280c6ad3dae6b 1,3-119
+  s_a3d400eeec9883::t_237e96e78ad22d 2
+README.md
+  s_a3d400eeec9883::t_b433cc14881938 116-117,123-128
+fixtures/utoo-repl-evjs/package-lock.json
+  s_a3d400eeec9883::t_3fd47037504079 1-2307
+fixtures/utoo-repl-react-app/package-lock.json
+  s_a3d400eeec9883::t_1fbf294cb85254 1-2175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "512a563925ddfc52f20941a448f3d14c46f55eea",
+  "prompts": {},
+  "sessions": {
+    "s_a3d400eeec9883": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "e9792901-6e77-4897-a8b6-31c1c411ab14",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "bshy522 <bshy522@gmail.com>"
+    },
+    "s_e452e8c1de41fe": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "e22e44a0-2f08-446d-a29b-285b115f66a4",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "bshy522 <bshy522@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02c894c8bced5f": 107,
+    "t_071cad9fe34d8c": 107,
+    "t_08007413cb4a81": 107,
+    "t_0c37a88771bba7": 107,
+    "t_0cad67aee51273": 107,
+    "t_0fcd7f50c63f48": 107,
+    "t_1260bb2fce0aae": 107,
+    "t_13a72248860358": 107,
+    "t_170046f0eddecf": 107,
+    "t_18c7411c03bd80": 107,
+    "t_237e96e78ad22d": 107,
+    "t_23a8d449338e2a": 107,
+    "t_23ebb25b50798a": 107,
+    "t_2e5db68cf40d10": 107,
+    "t_31354a874e1ee6": 107,
+    "t_32931853e3d450": 107,
+    "t_34a60785dc98d6": 107,
+    "t_39379b2d9998aa": 107,
+    "t_3cdd27475b6ea7": 107,
+    "t_3f7164f17c08cb": 107,
+    "t_4248518f2903fa": 107,
+    "t_4b5a42187914a0": 107,
+    "t_52e8e5da2249e4": 107,
+    "t_535e6b72a99ad9": 107,
+    "t_54014982d633e9": 107,
+    "t_54b4b6f2753a95": 107,
+    "t_554e242b08bbe7": 107,
+    "t_66c5a462145526": 107,
+    "t_67b0773977170d": 107,
+    "t_67f896e60e5200": 107,
+    "t_6872d115ab3a05": 107,
+    "t_6b56603d678a6e": 107,
+    "t_6b5d8b83c8807b": 107,
+    "t_6bb5e429437223": 107,
+    "t_6c9fa71802717d": 107,
+    "t_6d440ef885b465": 107,
+    "t_6d6e52a1ede4d6": 107,
+    "t_75991d2fa751c3": 107,
+    "t_7692fc51ad6c83": 107,
+    "t_78fe4f8a716b01": 107,
+    "t_7982569c9d1773": 107,
+    "t_8657195502c625": 107,
+    "t_865e04757c097e": 107,
+    "t_89437d34ab422d": 107,
+    "t_94f3f6d92867a1": 107,
+    "t_98f08012fa0be6": 107,
+    "t_9a2f41f60b2de4": 107,
+    "t_a30ff4a61b7fc2": 107,
+    "t_a54db6d6102780": 107,
+    "t_a680afef08f4bf": 107,
+    "t_ad2bad9278fae8": 107,
+    "t_b2e22b067fe53a": 107,
+    "t_b433cc14881938": 107,
+    "t_b4b34d2218ff78": 107,
+    "t_b6ea8aa29ea431": 107,
+    "t_b9a82a571e5761": 107,
+    "t_bd6c2812eea2a0": 107,
+    "t_bee451a6404f6e": 107,
+    "t_c0f846dba822e1": 107,
+    "t_c20b31be9a83eb": 107,
+    "t_c86c5445c60ce2": 107,
+    "t_ca1582fe452e18": 107,
+    "t_ca8e4f47067ca4": 107,
+    "t_cc0d03bcae44ce": 107,
+    "t_cfd088af80d392": 107,
+    "t_d14910f7a5118a": 107,
+    "t_d280c6ad3dae6b": 107,
+    "t_d64f383b42f3f6": 107,
+    "t_d7b41a616533be": 107,
+    "t_e26da6d3bd086a": 107,
+    "t_e395abb6a59cb3": 107,
+    "t_f139eb1cf9ca99": 107,
+    "t_f1c8e5a2d21806": 107,
+    "t_f1d6e0cf009284": 107,
+    "t_f3b2c3df22c4c1": 107,
+    "t_f511ad12fc81c8": 107,
+    "t_f6c59a1ce328e7": 107
+  }
+}
