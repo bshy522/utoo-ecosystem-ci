@@ -1,0 +1,22 @@
+scripts/utoo-repl/utoo-repl-evjs.spec.mjs
+  s_ede280a0185526::t_69cbde39915315 49-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "93ee0085f24e0538a83afa4d3e359f764046f7ae",
+  "prompts": {},
+  "sessions": {
+    "s_ede280a0185526": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f619d3cf-1c61-4d9f-9769-6fffc521db82",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "bshy522 <bshy522@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_69cbde39915315": 23
+  }
+}
