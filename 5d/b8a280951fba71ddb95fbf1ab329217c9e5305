@@ -1,0 +1,26 @@
+test/bench-cli.test.mjs
+  s_4923a504d1ff0b::t_5839c20462fdf3 7,105-133
+  s_4923a504d1ff0b::t_6b32f225b683c3 134
+src/bench/runner.mjs
+  s_4923a504d1ff0b::t_3367760470f997 242,276-286,336-345,358,360,367-368,385-386,402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5db8a280951fba71ddb95fbf1ab329217c9e5305",
+  "prompts": {},
+  "sessions": {
+    "s_4923a504d1ff0b": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1c3a8204-9f5a-4a8f-95d8-539aa7b06ae8",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "bshy522 <bshy522@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3367760470f997": 51,
+    "t_5839c20462fdf3": 51
+  }
+}
