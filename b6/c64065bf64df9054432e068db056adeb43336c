@@ -1,0 +1,43 @@
+scripts/check-workflow.mjs
+  s_07d81b039a7021::t_e1afc41e54e7b1 6,11,67-70
+test/bench-cli.test.mjs
+  s_07d81b039a7021::t_d49bd86232973a 6,76-116
+test/bench-comment.test.mjs
+  s_07d81b039a7021::t_53d6fa078acff4 1-62
+src/bench/runner.mjs
+  s_07d81b039a7021::t_e1d7ae83c3dc43 443-447
+src/bench/cli.mjs
+  s_07d81b039a7021::t_5caef751582cca 4,54,117-119,174
+src/bench/candidate.mjs
+  s_07d81b039a7021::t_492b85d346a037 17,19,21-22,26,44,66-92,177,180-181,187-190,193,207-210,221-230
+scripts/render-bench-comment.mjs
+  s_07d81b039a7021::t_b09b913485f956 1-107
+.github/workflows/web-bench.yml
+  s_07d81b039a7021::t_5ad92c254f1dbd 1-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b6c64065bf64df9054432e068db056adeb43336c",
+  "prompts": {},
+  "sessions": {
+    "s_07d81b039a7021": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c3980686-9f6d-4a52-be1f-3cc7a63844a4",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "bshy522 <bshy522@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_492b85d346a037": 50,
+    "t_53d6fa078acff4": 50,
+    "t_5ad92c254f1dbd": 50,
+    "t_5caef751582cca": 50,
+    "t_b09b913485f956": 50,
+    "t_d49bd86232973a": 50,
+    "t_e1afc41e54e7b1": 50,
+    "t_e1d7ae83c3dc43": 50
+  }
+}
